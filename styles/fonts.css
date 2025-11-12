@@ -1,0 +1,9 @@
+@font-face{
+    src: url(../assets/fonts/Alice-Regular.ttf);
+    font-family: "Alice";
+}
+
+@font-face{
+    src: url(../assets/fonts/Poppins-Regular.ttf);
+    font-family: "Poppins";
+}
